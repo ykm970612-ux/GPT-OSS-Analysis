@@ -58,10 +58,4 @@ x = [3,4], scale = [1,1], epsilon 무시:
 
 RMSNorm은 AttentionBlock 및 MLPBlock 앞에서 입력을 정규화하고, 모든 TransformerBlock을 통과한 후에도 적용된다. MLPBlock의 마지막 residual은 정규화 전 입력을 사용한다.
 
-## 확인할 점
-
-- 모든 성분이 0인 입력에서 epsilon은 어떤 역할을 하는가?
-- 1차원 입력과 2차원 입력에서 dim=-1은 각각 어느 축인가?
-- scale이 학습된 파라미터라는 말은 무엇인가?
-
 참고: [GPT-OSS RMSNorm 실제 구현](https://github.com/openai/gpt-oss/blob/main/gpt_oss/torch/model.py), [RMSNorm 논문](https://arxiv.org/abs/1910.07467), [PyTorch RMSNorm](https://docs.pytorch.org/docs/stable/generated/torch.nn.RMSNorm.html)

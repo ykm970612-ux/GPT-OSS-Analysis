@@ -98,6 +98,5 @@ $$
 | MLP2 | (n,4,2880) |
 | Weighted sum / Residual | (n,2880) |
 
-정적 분석 기준이며, 실제 성능 측정 결과가 아니다. PyTorch 참조 구현의 advanced indexing은 선택된 expert 텐서를 직접 구성하므로 최적화된 실행 방식의 효율과 동일하다고 가정할 수 없다.
 
 참고: [MLPBlock / swiglu 공식 구현](https://github.com/openai/gpt-oss/blob/main/gpt_oss/torch/model.py), [PyTorch einsum](https://docs.pytorch.org/docs/stable/generated/torch.einsum.html), [PyTorch topk](https://docs.pytorch.org/docs/stable/generated/torch.topk.html).

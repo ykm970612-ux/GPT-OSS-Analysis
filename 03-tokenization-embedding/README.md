@@ -28,12 +28,7 @@ Embedding은 매 토큰마다 거대한 행렬을 전부 곱해야 하는 연산
 
 ## 4. Unembedding 및 출력에 대한 개괄
 
-마지막 은닉 상태가 `(n,d)`라면 선형 출력 계층은 `(n,V)`의 logits를 생성한다. logits는 확률 자체가 아닌 비정규화 점수이다. 다음 토큰 선택에서는 마지막 위치의 logits를 사용한다. Temperature가 양수일 때 logits를 temperature로 나눈 뒤 softmax로 분포를 만들 수 있고, 0이면 greedy 선택을 사용한다. 세부 생성 알고리즘 분석은 이 문서 범위 외이다.
+마지막 은닉 상태가 `(n,d)`라면 선형 출력 계층은 `(n,V)`의 logits를 생성한다. logits는 확률 자체가 아닌 비정규화 점수이다. 다음 토큰 선택에서는 마지막 위치의 logits를 사용한다. Temperature가 양수일 때 logits를 temperature로 나눈 뒤 softmax로 분포를 만들 수 있고, 0이면 greedy 선택을 사용한다. 
 
-## 학습 질문
-
-- 토큰 ID의 정수값과 임베딩 벡터의 실수값은 무엇이 다른가?
-- 같은 토큰이 두 번 등장하면 Embedding 단계의 벡터는 같은가?
-- 세 토큰이 입력되면 출력 shape은 무엇인가?
 
 참고: [model.py](https://github.com/openai/gpt-oss/blob/main/gpt_oss/torch/model.py), [PyTorch Embedding](https://docs.pytorch.org/docs/stable/generated/torch.nn.Embedding.html), [Harmony](https://github.com/openai/harmony)
