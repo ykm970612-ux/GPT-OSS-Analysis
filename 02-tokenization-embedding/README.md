@@ -1,4 +1,4 @@
-# 03. Tokenization & Embedding
+# 02. Tokenization & Embedding
 
 ## 1. Tokenization
 

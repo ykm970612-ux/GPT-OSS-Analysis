@@ -1,4 +1,4 @@
-# 06. Mixture of Experts (MoE)
+# 04. Mixture of Experts (MoE)
 
 ## 1. Expert와 Router
 

@@ -1,4 +1,4 @@
-# 07. Mathematics
+# 05. Mathematics
 
 이 문서는 기존 코드 분석에서 등장한 수식을 모은 학습 노트.
 

@@ -1,4 +1,4 @@
-# 04. RMSNorm (Root Mean Square Normalization)
+# 03. RMSNorm (Root Mean Square Normalization)
 
 ## 1. 개념
 
