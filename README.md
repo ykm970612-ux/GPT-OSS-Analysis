@@ -27,7 +27,6 @@ OpenAI의 공개 가중치 언어 모델 GPT-OSS를 대상으로, 실제 PyTorch
 | GPT-OSS 구조 분석 | [PDF 열기 및 다운로드](https://drive.google.com/file/d/1OqvM7eW8Kw8dczyKDwwjMstn0TXcNsSQ/view?usp=sharing) |
 | GPT-OSS RMSNorm & MoE 분석 | [PDF 열기 및 다운로드](https://drive.google.com/file/d/114_nDPdZRgK0VdzXve6GHVkNEtHL55QG/view?usp=sharing) |
 
-발표자료는 Google Drive에서 관리하며, 링크를 통해 열람 및 다운로드할 수 있다.
 
 ## 분석 기준과 한계
 
