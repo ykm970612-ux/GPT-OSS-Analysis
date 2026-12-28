@@ -20,6 +20,15 @@ OpenAI의 공개 가중치 언어 모델 GPT-OSS를 대상으로, 실제 PyTorch
 | 05 | [Mathematics](05-mathematics/README.md) | 분석에 사용된 수학, 추가 학습 계획 |
 
 
+## 발표자료 (Presentation Materials)
+
+| 발표 주제 | 자료 |
+|---|---|
+| GPT-OSS 구조 분석 | [PDF 열기 및 다운로드](https://drive.google.com/file/d/1OqvM7eW8Kw8dczyKDwwjMstn0TXcNsSQ/view?usp=sharing) |
+| GPT-OSS RMSNorm & MoE 분석 | [PDF 열기 및 다운로드](https://drive.google.com/file/d/114_nDPdZRgK0VdzXve6GHVkNEtHL55QG/view?usp=sharing) |
+
+발표자료는 Google Drive에서 관리하며, 링크를 통해 열람 및 다운로드할 수 있다.
+
 ## 분석 기준과 한계
 
 - 2026년 11~12월 오픈런 활동에서 작성한 구조 및 코드 분석 발표자료를 바탕으로 정리했다.
